@@ -1,1 +1,0 @@
-StarbugPHP is a free and open-source development framework for PHP, employing a Model-View-Controller design pattern. Starbug integrates with the Bootstrap front-end framework and Dojo toolkit libraries. 
