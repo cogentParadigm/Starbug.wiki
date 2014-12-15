@@ -6,6 +6,9 @@ Getting started is easy. Assuming you have cloned a copy and are now in the proj
 
 1. Initialize git submodules
 
+    `git submodule init`
+    `git submodule update`
+
 1. Generate and edit a host configuration
 
 1. Run setup
